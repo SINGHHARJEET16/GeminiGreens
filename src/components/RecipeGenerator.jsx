@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import sanitizeHtml from 'sanitize-html';
 import "./css/recipeGenerator.css"
-import  recipeGenbackcover from "./images/recipeGenbackcover1.jpg"
+import  recipeGenbackcover from "./images/recipegenbackcover1.jpg"
 
 const RecipeCard = ({ onSubmit }) => {
   const [ingredients, setIngredients] = useState("");
